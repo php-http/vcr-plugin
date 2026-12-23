@@ -1,5 +1,9 @@
 # Change Log
 
+## 1.2.5
+
+- Allow installation with guzzlehttp/psr7 3
+
 ## 1.2.4
 
 - Support Symfony 8
